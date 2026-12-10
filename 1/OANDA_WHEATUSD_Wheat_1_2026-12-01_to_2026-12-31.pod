@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_WHEATUSD_Wheat_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_WHEATUSD_Wheat_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 5383,
+  "row_count": 6349,
   "first_candle": {
     "time": 1796086860,
     "Time": "2026-12-01T01:01:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 63
   },
   "last_candle": {
-    "time": 1796819340,
-    "Time": "2026-12-09T12:29:00.000000000Z",
-    "open": 5.569,
-    "high": 5.569,
-    "low": 5.569,
-    "close": 5.569,
-    "volume": 1
+    "time": 1796915700,
+    "Time": "2026-12-10T15:15:00.000000000Z",
+    "open": 5.581,
+    "high": 5.581,
+    "low": 5.576,
+    "close": 5.578,
+    "volume": 6
   },
   "csv_file": "OANDA_WHEATUSD_Wheat_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 5383,
+  "csv_row_count": 6349,
   "csv_first_candle": {
     "time": 1796086860,
     "Time": "2026-12-01T01:01:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 63
   },
   "csv_last_candle": {
-    "time": 1796819340,
-    "Time": "2026-12-09T12:29:00.000000000Z",
-    "open": 5.569,
-    "high": 5.569,
-    "low": 5.569,
-    "close": 5.569,
-    "volume": 1
+    "time": 1796915700,
+    "Time": "2026-12-10T15:15:00.000000000Z",
+    "open": 5.581,
+    "high": 5.581,
+    "low": 5.576,
+    "close": 5.578,
+    "volume": 6
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-09T12:31:27.000000000Z",
-  "generated_at": "2026-12-09T12:31:27.000000000Z",
+  "verified_at": "2026-12-10T15:17:05.000000000Z",
+  "generated_at": "2026-12-10T15:17:05.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-08T12:05:00Z",
-        "to": "2026-12-09T12:30:00Z",
+        "from": "2026-12-09T12:24:00Z",
+        "to": "2026-12-10T15:16:00Z",
         "code": 200,
         "msg": "OK"
       }
